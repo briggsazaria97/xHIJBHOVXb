@@ -1,0 +1,17 @@
+import random
+
+def generate_random_numbers():
+    random_numbers = [random.randint(1, 100) for _ in range(10)]
+    return random_numbers
+
+random_values = generate_random_numbers()
+print(random_values)
+
+for value in random_values:
+    if value % 2 == 0:
+        print(f"{value} is an even number")
+    else:
+        print(f"{value} is an odd number")
+
+average = sum(random_values) / len(random_values)
+print(f"The average of the random numbers is: {average}")
